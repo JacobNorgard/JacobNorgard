@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Jacob Norgard 👋  
 
-<!--
-**JacobNorgard/JacobNorgard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering student @ Penn State  
+💻 Senior IT Specialist in the U.S. Army  
 
-Here are some ideas to get you started:
+I love working on projects that sit at the intersection of software, hardware, and security. 
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech & Tools
+- **Languages:** Java, C#, C/C++, SQL, MIPS Assembly, and Python  
+- **Networking:** Cisco CUCM, SIP, Firewalls, Routers, Switches, and Servers. 
+- **Certifications:** CompTIA Security+, Cisco CCNA  
+
+---
+
+### 🚀 Current Projects
+
+- 📊 ** C# ** 
+- 🕹️ **MIPS Assembly Games** – Simon, Reaction Time, Whack-a-Mole  
+- 🗄️ **Database Systems** – stored procedures, normalization, advanced SQL views  
+
+---
+
+### 🌱 Interests
+- Cybersecurity & Red Team tools  
+- Embedded systems & hardware/software integration  
+- Defense-oriented programming (Ada, secure coding practices)  
+ 
+---
+
+⚡ Currently learning Ada since it is a neiche language.   
+
