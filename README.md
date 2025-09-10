@@ -3,7 +3,7 @@
 🎓 Software Engineering student @ Penn State  
 💻 Senior IT Specialist in the U.S. Army  
 
-I love working on projects that sit at the intersection of software, hardware, and security. 
+I enjoy working on projects that sit at the intersection of software, hardware, and security. 
 ---
 
 ### 🔧 Tech & Tools
